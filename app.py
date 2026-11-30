@@ -181,4 +181,4 @@ if __name__ == '__main__':
     # Add some sample data on startup
     print("Starting Student API with in-memory storage...")
     print("Note: All data will be lost when the container stops!")
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    app.run(host='127.0.0.1', port=5000, debug=False)
